@@ -59,3 +59,8 @@ gives your team one prioritised list: what needs a person now, what can wait, an
 ## License
 
 MIT.
+
+## Read more
+
+- [A blank page that returns 200: why uptime stays green while the site is broken](https://www.ark-manager.com/php-site-blank-page-no-error/)
+- [Free site failure alerts for every platform](https://www.ark-manager.com/free-site-failure-alerts/)
