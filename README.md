@@ -62,5 +62,6 @@ MIT.
 
 ## Read more
 
+- [Why we built it: thirty years of deciding what to fix first](https://www.ark-manager.com/why-we-built-it/)
 - [A blank page that returns 200: why uptime stays green while the site is broken](https://www.ark-manager.com/php-site-blank-page-no-error/)
 - [Free site failure alerts for every platform](https://www.ark-manager.com/free-site-failure-alerts/)
